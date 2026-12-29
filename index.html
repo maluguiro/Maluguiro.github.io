@@ -72,7 +72,47 @@
       <section id="proyectos">
         <h2>Proyectos</h2>
 
-        <details class="card project-accordion" open>
+        <details id="numora" class="card project-accordion" open>
+          <summary class="project-accordion__summary">
+            <div class="project-accordion__copy">
+              <h3>Numora · Innova Lab</h3>
+              <p>Costos, precios y punto de equilibrio para emprendimientos</p>
+            </div>
+            <div class="project-accordion__meta">
+              <span class="project-status">Proyecto colaborativo destacado · MVP terminado</span>
+              <span class="project-accordion__chevron" aria-hidden="true"></span>
+            </div>
+          </summary>
+          <div class="project-accordion__body">
+            <p class="muted">Numora es una aplicación web que ayuda a emprendimientos a entender cuánto les cuesta producir, fijar precios y calcular cuánto necesitan vender para cubrir sus gastos. El MVP también reúne herramientas de compras y consultas con IA. <a href="https://numora-beige.vercel.app/" target="_blank" rel="noopener noreferrer">Visitar la web de Numora</a>.</p>
+            <div class="project-roles">
+              <span class="project-roles__label">Mis roles en el equipo:</span>
+              <span class="project-role-tag">Análisis funcional</span>
+              <span class="project-role-tag">Desarrollo Full Stack</span>
+              <span class="project-role-tag">QA y automatización</span>
+            </div>
+            <div class="centeno-strip" aria-label="Capturas públicas de Numora">
+              <a href="assets/numora/01-inicio.jpg">
+                <img src="assets/numora/01-inicio.jpg" alt="Ampliar la portada de Numora con sus tres herramientas para emprendedores" width="1348" height="926" loading="lazy">
+              </a>
+              <a href="assets/numora/02-calculadora.jpg">
+                <img src="assets/numora/02-calculadora.jpg" alt="Ampliar el ejemplo público de la calculadora con precios y gráfico de equilibrio" width="1348" height="926" loading="lazy">
+              </a>
+            </div>
+            <h4>Mis aportes al MVP</h4>
+            <ul>
+              <li><strong>Análisis funcional.</strong> Traducí reglas de costos, unidades de compra, rendimientos y presentaciones de venta en flujos y criterios de aceptación. Documenté ambigüedades y casos límite para que el equipo pudiera discutirlos e implementarlos.</li>
+              <li><strong>Motor de costos y punto de equilibrio.</strong> Trabajé en el cálculo de costos variables a partir de recetas e insumos, en la persistencia del costo variable unitario y en el servicio y los componentes de la vista de punto de equilibrio.</li>
+              <li><strong>Creación de Mora, la asistente de ayuda de Numora.</strong> Diseñé e implementé Mora junto al equipo para orientar a quienes usan la aplicación y explicar conceptos de costos, precios y equilibrio. Trabajé en su interfaz, la navegación por teclado, la base de conocimiento y la derivación al chat de datos cuando la consulta requiere información del negocio.</li>
+              <li><strong>Interfaz y accesibilidad.</strong> Colaboré en la integración de la identidad visual, centralicé colores del sistema y corregí problemas de uso en mobile, incluidos el encabezado, los modales y el asistente con el teclado abierto.</li>
+              <li><strong>QA e integración.</strong> Revisé pull requests, validé cálculos y flujos, y agregué pruebas de regresión automatizadas, entre ellas una E2E para el inicio de sesión con Google.</li>
+            </ul>
+            <h4>Herramientas y tecnologías</h4>
+            <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vitest</li><li>GitHub</li></ul>
+          </div>
+        </details>
+
+        <details class="card project-accordion">
           <summary class="project-accordion__summary">
             <div class="project-accordion__copy">
               <h3>CENTENO</h3>
@@ -137,36 +177,6 @@
             <ul class="stack"><li>Flutter</li><li>GPX</li><li>Testing E2E</li><li>Pruebas de regresión</li><li>GitHub</li></ul>
             <div class="links">
               <a class="btn" href="https://nav-ride.com/progreso" target="_blank" rel="noopener noreferrer">Ver dashboard</a>
-              <a class="btn" href="/qa/">Ver trabajo de QA</a>
-            </div>
-          </div>
-        </details>
-
-        <details id="numora" class="card project-accordion">
-          <summary class="project-accordion__summary">
-            <div class="project-accordion__copy">
-              <h3>Numora · Innova Lab</h3>
-              <p>Herramienta de costos, precios y punto de equilibrio para emprendimientos</p>
-            </div>
-            <div class="project-accordion__meta">
-              <span class="project-status">Proyecto colaborativo</span>
-              <span class="project-accordion__chevron" aria-hidden="true"></span>
-            </div>
-          </summary>
-          <div class="project-accordion__body">
-              <div class="project-roles"><span class="project-roles__label">Mi rol:</span><span class="project-role-tag">Análisis funcional</span><span class="project-role-tag">QA</span><span class="project-role-tag">Desarrollo de interfaz</span></div>
-            <h4>Sobre el producto</h4>
-            <p class="muted">Aplicación web que ayuda a emprendimientos a calcular costos de productos, estimar precios de venta y entender su punto de equilibrio.</p>
-            <h4>Mi participación</h4>
-            <ul>
-              <li>Traducí reglas de costos, unidades y presentaciones de insumos en flujos y criterios de aceptación para el equipo.</li>
-              <li>Revisé pull requests y validé cálculos y flujos con pruebas funcionales y de regresión.</li>
-              <li>Implementé mejoras de interfaz y navegación por teclado en Mora, la asistente de ayuda de Numora.</li>
-            </ul>
-            <h4>Herramientas y tecnologías</h4>
-            <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vitest</li><li>GitHub</li></ul>
-            <div class="links">
-              <a class="btn btn--primary" href="https://numora-beige.vercel.app/" target="_blank" rel="noopener noreferrer">Visitar Numora</a>
               <a class="btn" href="/qa/">Ver trabajo de QA</a>
             </div>
           </div>
