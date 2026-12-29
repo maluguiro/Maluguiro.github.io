@@ -1929,3 +1929,23 @@ a.btn{ border-bottom: 0; }
 .project-role-tag{display:inline-flex;align-items:center;padding:3px 9px;border-radius:6px;background:var(--accent-soft);border:1px solid var(--accent-soft-border);color:var(--pink-soft-2);font-size:.75rem;font-weight:650;line-height:1.5}
 .project-accordion__body h4{font-size:.95rem;margin:18px 0 6px;color:var(--ink)}
 .project-accordion__body h4:first-child{margin-top:4px}
+
+/* Miniaturas compactas del portfolio */
+.centeno-strip{ grid-template-columns: repeat(2, minmax(0, 220px)); }
+.instant-strip{ grid-template-columns: repeat(auto-fit, minmax(78px, 110px)); max-width: 500px; }
+.centeno-strip img, .instant-strip img{ max-height: 150px; object-fit: contain; }
+.folder-gallery{ max-width: 480px; margin-inline: auto; }
+.mora-preview{ display: inline-flex; align-items: center; gap: 10px; margin-top: 14px; padding: 4px 14px 4px 6px; border: 1px solid var(--accent-soft-border); border-radius: 16px; background: var(--accent-soft); color: var(--ink); font: inherit; cursor: pointer; text-align: left; }
+.mora-preview__avatar{ position: relative; flex: 0 0 64px; display: grid; place-items: center; }
+.mora-preview__avatar img{ display: block; width: 64px; height: 64px; object-fit: contain; }
+.mora-preview__avatar .mora-preview__wave{ position: absolute; inset: 0; display: none; }
+.mora-preview:focus-visible{ outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference){
+  .mora-preview:is(:hover,:focus-visible) .mora-preview__wave[src]{ display: block; }
+  .mora-preview:is(:hover,:focus-visible) .mora-preview__avatar img:first-child:has(+ .mora-preview__wave[src]){ visibility: hidden; }
+  .mora-preview:is(:hover,:focus-visible) .mora-preview__avatar{ animation: mora-hop 320ms ease-out; }
+  @keyframes mora-hop{ 50%{ transform: translateY(-7px); } }
+}
+@media (prefers-reduced-motion: reduce){
+  .centeno-strip a:hover, .instant-strip a:hover{ transform: none; }
+}

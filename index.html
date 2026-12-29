@@ -91,21 +91,30 @@
               <span class="project-role-tag">Desarrollo Full Stack</span>
               <span class="project-role-tag">QA y automatización</span>
             </div>
+            <button class="mora-preview" type="button" data-open-gallery="numora">
+              <span class="mora-preview__avatar" aria-hidden="true">
+                <img src="assets/numora/mora-quieta.png" alt="" width="64" height="64">
+                <img class="mora-preview__wave" alt="" width="64" height="64">
+              </span>
+              <span>¡Hacé clic para ver más de Numora!</span>
+            </button>
             <div class="centeno-strip" aria-label="Capturas públicas de Numora">
-              <a href="assets/numora/01-inicio.jpg">
+              <a href="assets/numora/01-inicio.jpg" data-open-gallery="numora" data-gallery-index="0">
                 <img src="assets/numora/01-inicio.jpg" alt="Ampliar la portada de Numora con sus tres herramientas para emprendedores" width="1348" height="926" loading="lazy">
               </a>
-              <a href="assets/numora/02-calculadora.jpg">
+              <a href="assets/numora/02-calculadora.jpg" data-open-gallery="numora" data-gallery-index="1">
                 <img src="assets/numora/02-calculadora.jpg" alt="Ampliar el ejemplo público de la calculadora con precios y gráfico de equilibrio" width="1348" height="926" loading="lazy">
               </a>
             </div>
-            <h4>Mis aportes al MVP</h4>
+            <h4>Mi trabajo en el equipo de desarrollo</h4>
+            <p class="muted">En Innova Lab trabajé con el equipo desde la definición de reglas de negocio hasta la implementación, revisión e integración de cambios del MVP.</p>
             <ul>
-              <li><strong>Análisis funcional.</strong> Traducí reglas de costos, unidades de compra, rendimientos y presentaciones de venta en flujos y criterios de aceptación. Documenté ambigüedades y casos límite para que el equipo pudiera discutirlos e implementarlos.</li>
-              <li><strong>Motor de costos y punto de equilibrio.</strong> Trabajé en el cálculo de costos variables a partir de recetas e insumos, en la persistencia del costo variable unitario y en el servicio y los componentes de la vista de punto de equilibrio.</li>
-              <li><strong>Creación de Mora, la asistente de ayuda de Numora.</strong> Diseñé e implementé Mora junto al equipo para orientar a quienes usan la aplicación y explicar conceptos de costos, precios y equilibrio. Trabajé en su interfaz, la navegación por teclado, la base de conocimiento y la derivación al chat de datos cuando la consulta requiere información del negocio.</li>
-              <li><strong>Interfaz y accesibilidad.</strong> Colaboré en la integración de la identidad visual, centralicé colores del sistema y corregí problemas de uso en mobile, incluidos el encabezado, los modales y el asistente con el teclado abierto.</li>
-              <li><strong>QA e integración.</strong> Revisé pull requests, validé cálculos y flujos, y agregué pruebas de regresión automatizadas, entre ellas una E2E para el inicio de sesión con Google.</li>
+              <li><strong>Análisis funcional de costos y presentaciones.</strong> Revisé cómo se conectaban insumos, recetas, rendimiento y presentaciones de venta. Bajé casos ambiguos a criterios de aceptación, como qué unidad se compra, cuánto consume una receta y cómo se calcula el costo por unidad o por caja.</li>
+              <li><strong>Cálculo y persistencia del costo variable.</strong> Implementé junto al equipo conversiones de unidades y cálculos exactos por receta. Integré el guardado del rendimiento y del costo variable unitario, con recálculo al editar recetas o insumos y tratamiento de productos previos sin rendimiento registrado.</li>
+              <li><strong>Vista de punto de equilibrio.</strong> Implementé el servicio y la interfaz que muestran cuánto aporta cada presentación, cuántas unidades hay que vender y cómo ese resultado cubre los gastos mensuales. Incorporé gráfico, tabla, prueba de cierre y avisos para productos cuyo precio no supera su costo variable.</li>
+              <li><strong>Creación de Mora.</strong> Diseñé e implementé junto al equipo la asistente de ayuda de Numora. Construí la interfaz flotante, el saludo animado y la navegación por teclado. Documenté en su base de conocimiento cómo funcionan el recargo, la contribución y el equilibrio, y ajusté la derivación al chat de datos cuando la consulta requiere información del negocio.</li>
+              <li><strong>Interfaz y experiencia móvil.</strong> Integré la identidad visual en pantallas públicas y de autenticación y trabajé en componentes y colores compartidos. Corregí el desbordamiento del encabezado, adapté Mora al área visible al abrir el teclado y ajusté los modales de catálogo para que los campos y botones sigan accesibles.</li>
+              <li><strong>QA y automatización.</strong> Revisé PRs y validé cálculos con casos de referencia y variantes. Agregué siete regresiones E2E de acceso con Google para cubrir teclado, mobile, fallos simulados de conexión y persistencia de sesión. La suite de esa entrega registró 86 pruebas aprobadas y dos omitidas preexistentes.</li>
             </ul>
             <h4>Herramientas y tecnologías</h4>
             <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vitest</li><li>GitHub</li></ul>
@@ -141,10 +150,10 @@
             </div>
 
             <div class="centeno-strip">
-              <a href="#centeno-1" aria-label="Ampliar vista general de Centeno">
+              <a href="#centeno-1" data-open-gallery="centeno" data-gallery-index="0" aria-label="Ampliar vista general de Centeno">
                 <img src="assets/centeno/01-centeno-overview.jpg" alt="Vista general de Centeno" loading="lazy">
               </a>
-              <a href="#centeno-2" aria-label="Ampliar funcionalidades de Centeno">
+              <a href="#centeno-2" data-open-gallery="centeno" data-gallery-index="1" aria-label="Ampliar funcionalidades de Centeno">
                 <img src="assets/centeno/02-centeno-funcionalidades.jpg" alt="Funcionalidades de Centeno" loading="lazy">
               </a>
             </div>
@@ -275,10 +284,10 @@
             </div>
 
             <div class="instant-strip">
-              <a href="#instant-1"><img src="assets/instant/01-home.png" alt="Instant Home" loading="lazy"></a>
-              <a href="#instant-2"><img src="assets/instant/02-agregar-movimiento.png" alt="Agregar movimiento" loading="lazy"></a>
-              <a href="#instant-5"><img src="assets/instant/05-presupuesto-semanal.png" alt="Presupuesto semanal" loading="lazy"></a>
-              <a href="#instant-7"><img src="assets/instant/07-calendario.png" alt="Calendario" loading="lazy"></a>
+              <a href="#instant-1" data-open-gallery="instant" data-gallery-index="0"><img src="assets/instant/01-home.png" alt="Instant Home" loading="lazy"></a>
+              <a href="#instant-2" data-open-gallery="instant" data-gallery-index="1"><img src="assets/instant/02-agregar-movimiento.png" alt="Agregar movimiento" loading="lazy"></a>
+              <a href="#instant-5" data-open-gallery="instant" data-gallery-index="4"><img src="assets/instant/05-presupuesto-semanal.png" alt="Presupuesto semanal" loading="lazy"></a>
+              <a href="#instant-7" data-open-gallery="instant" data-gallery-index="6"><img src="assets/instant/07-calendario.png" alt="Calendario" loading="lazy"></a>
             </div>
           </div>
         </details>
@@ -617,7 +626,7 @@
   </a>
   <div class="pe-modal" data-pe-modal aria-hidden="true">
     <div class="pe-modal__backdrop" data-close></div>
-    <div class="pe-modal__panel" role="dialog" aria-modal="true" aria-label="Galeria ProctoEtic">
+    <div class="pe-modal__panel" role="dialog" aria-modal="true" aria-label="Galería de imágenes">
       <button class="pe-modal__close" type="button" data-close aria-label="Cerrar">&times;</button>
       <button class="pe-modal__nav pe-modal__nav--prev" type="button" data-prev aria-label="Anterior">&lsaquo;</button>
       <figure class="pe-modal__figure">
@@ -634,6 +643,9 @@
   <script>
     (function () {
       var galleries = {
+        numora: [{"src":"assets/numora/01-inicio.jpg","caption":"Portada pública de Numora"},{"src":"assets/numora/02-calculadora.jpg","caption":"Calculadora de costos y ejemplo de punto de equilibrio"}],
+        centeno: [{"src":"assets/centeno/01-centeno-overview.jpg","caption":"Vista general de Centeno"},{"src":"assets/centeno/02-centeno-funcionalidades.jpg","caption":"Funcionalidades de Centeno"}],
+        instant: [{"src":"assets/instant/01-home.png","caption":"Instant Home"},{"src":"assets/instant/02-agregar-movimiento.png","caption":"Agregar movimiento"},{"src":"assets/instant/03-movimientos.png","caption":"Movimientos"},{"src":"assets/instant/04-presupuesto-ahorro.png","caption":"Presupuesto y ahorro"},{"src":"assets/instant/05-presupuesto-semanal.png","caption":"Presupuesto semanal"},{"src":"assets/instant/06-presupuesto-metas.png","caption":"Metas"},{"src":"assets/instant/07-calendario.png","caption":"Calendario"},{"src":"assets/instant/08-cuenta-login.png","caption":"Cuenta y login"}],
         proctoetic: [
           { src: "assets/proctoetic/01-login.png", caption: "Login" },
           { src: "assets/proctoetic/02-dashboard.png", caption: "Dashboard" },
@@ -665,6 +677,7 @@
       var modalCount = modal.querySelector("[data-modal-count]");
       var closeBtn = modal.querySelector(".pe-modal__close");
 
+      var opener;
       var currentIndex = 0;
       var currentGallery = galleries.proctoetic;
 
@@ -690,6 +703,7 @@
       function closeModal() {
         modal.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
+        if (opener) opener.focus();
       }
 
       function next() {
@@ -704,12 +718,24 @@
 
       openButtons.forEach(function (btn) {
         btn.addEventListener("click", function (event) {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
           event.preventDefault();
+          opener = btn;
           var galleryName = btn.getAttribute("data-open-gallery") || "proctoetic";
           var index = parseInt(btn.getAttribute("data-gallery-index") || "0", 10);
           openModal(galleryName, isNaN(index) ? 0 : index);
         });
       });
+
+      var mora = document.querySelector(".mora-preview");
+      if (mora && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        var wave = mora.querySelector(".mora-preview__wave");
+        function greet() {
+          if (!wave.hasAttribute("src")) wave.src = "assets/numora/mora-saludo.gif";
+        }
+        mora.addEventListener("pointerenter", greet, { once: true });
+        mora.addEventListener("focus", greet, { once: true });
+      }
 
       if (nextBtn) nextBtn.addEventListener("click", next);
       if (prevBtn) prevBtn.addEventListener("click", prev);
@@ -720,6 +746,15 @@
 
       document.addEventListener("keydown", function (e) {
         if (modal.getAttribute("aria-hidden") === "true") return;
+        if (e.key === "Tab") {
+          var controls = Array.from(modal.querySelectorAll("button:not([hidden])"));
+          var first = controls[0];
+          var last = controls[controls.length - 1];
+          if ((e.shiftKey && document.activeElement === first) || (!e.shiftKey && document.activeElement === last)) {
+            e.preventDefault();
+            (e.shiftKey ? last : first).focus();
+          }
+        }
         if (e.key === "Escape") closeModal();
         if (e.key === "ArrowRight") next();
         if (e.key === "ArrowLeft") prev();
