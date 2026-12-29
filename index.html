@@ -112,7 +112,7 @@
         </details>
 
         <!-- Proyectos colaborativos: contribuciones diferenciadas por disciplina -->
-        <details class="card project-accordion">
+        <details id="navride" class="card project-accordion">
           <summary class="project-accordion__summary">
             <div class="project-accordion__copy">
               <h3>NavRide</h3>
@@ -124,13 +124,17 @@
             </div>
           </summary>
           <div class="project-accordion__body">
-              <div class="project-roles"><span class="project-roles__label">Roles durante el proyecto:</span><span class="project-role-tag">Analista funcional</span><span class="project-role-tag">Desarrollo fullstack</span><span class="project-role-tag">QA Engineer</span></div>
+              <div class="project-roles"><span class="project-roles__label">Mi rol:</span><span class="project-role-tag">QA funcional y E2E</span><span class="project-role-tag">Análisis funcional</span></div>
             <h4>Sobre el producto</h4>
             <p class="muted">Plataforma de navegación GPS orientada a rutas y conducción off-road, con navegación guiada y gestión de recorridos GPX.</p>
             <h4>Mi participación</h4>
-            <p class="muted">Colaboré en el análisis funcional, debugging y resolución de incidencias relacionadas con rutas GPX, navegación y ciclo de vida de la aplicación. Participé en revisiones de cambios, pruebas de regresión y seguimiento de problemas. El dashboard de incidencias ayudó a centralizar prioridades y a dar visibilidad al trabajo pendiente del equipo.</p>
+            <ul>
+              <li>Validé flujos de navegación guiada y recorridos GPX, investigué incidencias y documenté escenarios de regresión para el equipo.</li>
+              <li>Preparé una prueba E2E reproducible para verificar que el indicador de posición se oriente correctamente en un giro de 90°.</li>
+              <li>Participé en la preparación de validaciones previas a la entrega para indicaciones por voz, elevación y puntos de interés.</li>
+            </ul>
             <h4>Herramientas y tecnologías</h4>
-            <ul class="stack"><li>Flutter</li><li>Git / GitHub</li><li>GitHub Actions</li><li>Node.js</li><li>Issues y PRs</li><li>Testing funcional</li></ul>
+            <ul class="stack"><li>Flutter</li><li>GPX</li><li>Testing E2E</li><li>Pruebas de regresión</li><li>GitHub</li></ul>
             <div class="links">
               <a class="btn" href="https://nav-ride.com/progreso" target="_blank" rel="noopener noreferrer">Ver dashboard</a>
               <a class="btn" href="/qa/">Ver trabajo de QA</a>
@@ -138,26 +142,33 @@
           </div>
         </details>
 
-        <details class="card project-accordion">
+        <details id="numora" class="card project-accordion">
           <summary class="project-accordion__summary">
             <div class="project-accordion__copy">
-              <h3>Innova Lab</h3>
+              <h3>Numora · Innova Lab</h3>
               <p>Herramienta de costos, precios y punto de equilibrio para emprendimientos</p>
             </div>
             <div class="project-accordion__meta">
-              <span class="project-status">Proyecto colaborativo · MVP en desarrollo</span>
+              <span class="project-status">Proyecto colaborativo</span>
               <span class="project-accordion__chevron" aria-hidden="true"></span>
             </div>
           </summary>
           <div class="project-accordion__body">
-              <div class="project-roles"><span class="project-roles__label">Roles durante el proyecto:</span><span class="project-role-tag">Analista funcional</span><span class="project-role-tag">Desarrollo fullstack</span><span class="project-role-tag">QA Engineer</span></div>
+              <div class="project-roles"><span class="project-roles__label">Mi rol:</span><span class="project-role-tag">Análisis funcional</span><span class="project-role-tag">QA</span><span class="project-role-tag">Desarrollo de interfaz</span></div>
             <h4>Sobre el producto</h4>
-            <p class="muted">Aplicación para gestionar costos, precios de venta y punto de equilibrio de emprendimientos, desarrollada en un proyecto colaborativo vinculado a una iniciativa del Gobierno de la Ciudad de Buenos Aires. Actualmente se encuentra en etapa de MVP.</p>
+            <p class="muted">Aplicación web que ayuda a emprendimientos a calcular costos de productos, estimar precios de venta y entender su punto de equilibrio.</p>
             <h4>Mi participación</h4>
-            <p class="muted">Participo en el análisis de requerimientos, la definición de flujos, reglas de negocio, pantallas y criterios de aceptación. También colaboro con el desarrollo, la revisión de PRs y la validación de funcionalidades y cálculos, identificando escenarios que requieren correcciones antes de su integración.</p>
+            <ul>
+              <li>Traducí reglas de costos, unidades y presentaciones de insumos en flujos y criterios de aceptación para el equipo.</li>
+              <li>Revisé pull requests y validé cálculos y flujos con pruebas funcionales y de regresión.</li>
+              <li>Implementé mejoras de interfaz y navegación por teclado en Mora, la asistente de ayuda de Numora.</li>
+            </ul>
             <h4>Herramientas y tecnologías</h4>
-            <ul class="stack"><li>Git / GitHub</li><li>Pull Requests</li><li>Análisis funcional</li><li>Testing funcional</li><li>Revisión de incidencias</li></ul>
-            <div class="links"><a class="btn" href="/qa/">Ver trabajo de QA</a></div>
+            <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Vitest</li><li>GitHub</li></ul>
+            <div class="links">
+              <a class="btn btn--primary" href="https://numora-beige.vercel.app/" target="_blank" rel="noopener noreferrer">Visitar Numora</a>
+              <a class="btn" href="/qa/">Ver trabajo de QA</a>
+            </div>
           </div>
         </details>
 
